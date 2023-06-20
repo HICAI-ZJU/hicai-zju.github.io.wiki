@@ -3,9 +3,9 @@
 ##  AI for Science
 * Yin Fang, Qiang Zhang, Ningyu Zhang, Zhuo Chen, Xiang Zhuang, Xin Shao, Xiaohui Fan, Huajun Chen*.[Knowledge graph-enhanced molecular contrastive learning with functional prompt](https://www.nature.com/articles/s42256-023-00654-0). **Nature Machine Intelligence**. 2023.  <br>
 [`Code`](https://github.com/HICAI-ZJU/KANO) | `Resource`
-
+* Zeyuan Wang, Qiang Zhang, Shuang-Wei HU, Haoran Yu, Xurui Jin, Zhichen Gong, Huajun Chen*. Multi-level Protein Structure Pre-training via Prompt Learning. ICLR2023.
+[`Code`](https://github.com/HICAI-ZJU/PromptProtein) | [`Resource`](https://hicai-zju.github.io/ProteinPromptEngineering/)
 * Xiang Zhuang, Qiang Zhang, Bin Wu, Keyan Ding, Yin Fang, Huajun Chen*. Graph Sampling-based Meta-Learning for Molecular Property Prediction. IJCAI2023.
-* Zeyuan Wang, Qiang Zhang, Shuang-Wei HU, Haoran Yu, Xurui Jin, Zhichen Gong, Huajun Chen*. Multi-level Protein Structure Pre-training via Prompt Learning. ICLR2023. 
 * Jie Liao , Jingyang Qian , Yin Fang , Zhuo Chen , Xiang Zhuang , Ningyu Zhang , Xin Shao , Yining Hu , Penghui Yang , Junyun Cheng , Yang Hu , Lingqi Yu , Haihong Yang , Jinlu Zhang , Xiaoyan Lu , Li Shao , Dan Wu , Yue Gao , Huajun Chen*, Xiaohui Fan*. De novo analysis of bulk RNA-seq data at spatially resolved single-cell resolution. Nature Communications. 2022. 
 * Xin Shao , Chengyu Li , Haihong Yang , Xiaoyan Lu , Jie Liao , Penghui Yang , Huajun Chen*, Xiao Xu，Xiaohui Fan. Knowledge-graph-based cell-cell communication inference for spatially resolved transcriptomic data with SpaTalk. Nature Communications. 2022.
 * Ningyu Zhang, Zhen Bi, Xiaozhuan Liang, Siyuan Cheng, Haosen Hong, Shumin Deng, Qiang Zhang, Jiazhang Lian, Huajun Chen*.  OntoProtein: Protein Pretraining With Gene Ontology Embedding.  Tenth International Conference on Learning Representations. ICLR2022. 
