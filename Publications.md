@@ -18,7 +18,7 @@
 * Mingyang Chen, Wen Zhang, Yuxia Geng, Zezhong Xu, Jeff Z. Pan, Huajun Chen*. Generalizing to Unseen Elements: A Survey on Knowledge Extrapolation for Knowledge Graphs. IJCAI2023.
 * Ningyu Zhang, Lei Li, Xiang Chen, Xiaozhuan Liang, Shumin Deng, Huajun Chen*. Multimodal Analogical Reasoning over Knowledge Graphs. ICLR2023.
 * Wen Zhang, Yushan Zhu, Mingyang Chen, Yuxia Geng, Yufeng Huang, Yajing Xu, Wenting Song, Huajun Chen*.  KGTransformer: Structure Pre-training and Prompt Tuning for Knowledge Graph Transfer. WWW2023. 
-* Shuofei Qiao, Yixin Ou, Ningyu Zhang, Xiang Chen, Yunzhi Yao, Shumin Deng, Chuanqi Tan, Fei Huang, Huajun Chen*. Reasoning with Language Model Prompting: A Survey. ACL2013.
+* Shuofei Qiao, Yixin Ou, Ningyu Zhang, Xiang Chen, Yunzhi Yao, Shumin Deng, Chuanqi Tan, Fei Huang, Huajun Chen*. Reasoning with Language Model Prompting: A Survey. ACL2023.
 * Yunzhi Yao, Shengyu Mao, Xiang Chen, Shumin Deng, Ningyu Zhang, Xi Chen and Huajun Chen*. Schema-aware Reference as Prompt Improves Data-Efficient Knowledge Graph Construction. SIGIR2023. 
 * Mingyang Chen,Wen Zhang,Zhen Yao, Yushan Zhu, Yang Gao,Jeff Z. Pan,Huajun Chen*. Entity-Agnostic Representation Learning for Parameter-Efficient Knowledge Graph Embedding. Thirty-Seventh AAAI Conference on Artificial Intelligence. AAAI2023
 * Zhen Yao，Wen Zhang，Mingyang Chen,Yufeng Huang,Yi Yang,Huajun Chen. Analogical Inference Enhanced Knowledge Graph Embedding.  Thirty-Seventh AAAI Conference on Artificial Intelligence. AAAI2023
