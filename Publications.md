@@ -3,13 +3,14 @@
 ##  AI for Science
 * Yin Fang, Qiang Zhang, Ningyu Zhang, Zhuo Chen, Xiang Zhuang, Xin Shao, Xiaohui Fan, Huajun Chen*.[Knowledge graph-enhanced molecular contrastive learning with functional prompt](https://www.nature.com/articles/s42256-023-00654-0). **Nature Machine Intelligence**. 2023.  <br>
 [`Code`](https://github.com/HICAI-ZJU/KANO) | `Resource`
-* Zeyuan Wang, Qiang Zhang, Shuang-Wei HU, Haoran Yu, Xurui Jin, Zhichen Gong, Huajun Chen*. Multi-level Protein Structure Pre-training via Prompt Learning. **International Conference on Learning Representations(ICLR)** 2023. <br>
+* Zeyuan Wang, Qiang Zhang, Shuang-Wei HU, Haoran Yu, Xurui Jin, Zhichen Gong, Huajun Chen*. Multi-level Protein Structure Pre-training via Prompt Learning. **International Conference on Learning Representations(ICLR)**. 2023. <br>
 [`Code`](https://github.com/HICAI-ZJU/PromptProtein) | [`Resource`](https://hicai-zju.github.io/ProteinPromptEngineering/)
 * Xiang Zhuang, Qiang Zhang, Bin Wu, Keyan Ding, Yin Fang, Huajun Chen*. Graph Sampling-based Meta-Learning for Molecular Property Prediction. IJCAI2023.
 * Jie Liao , Jingyang Qian , Yin Fang , Zhuo Chen , Xiang Zhuang , Ningyu Zhang , Xin Shao , Yining Hu , Penghui Yang , Junyun Cheng , Yang Hu , Lingqi Yu , Haihong Yang , Jinlu Zhang , Xiaoyan Lu , Li Shao , Dan Wu , Yue Gao , Huajun Chen*, Xiaohui Fan*. De novo analysis of bulk RNA-seq data at spatially resolved single-cell resolution. Nature Communications. 2022. 
 * Xin Shao , Chengyu Li , Haihong Yang , Xiaoyan Lu , Jie Liao , Penghui Yang , Huajun Chen*, Xiao Xu，Xiaohui Fan. Knowledge-graph-based cell-cell communication inference for spatially resolved transcriptomic data with SpaTalk. Nature Communications. 2022.
 * Ningyu Zhang, Zhen Bi, Xiaozhuan Liang, Siyuan Cheng, Haosen Hong, Shumin Deng, Qiang Zhang, Jiazhang Lian, Huajun Chen*.  OntoProtein: Protein Pretraining With Gene Ontology Embedding.  Tenth International Conference on Learning Representations. ICLR2022. 
 * Yin Fang, Qiang Zhang, Haihong Yang, Xiang Zhuang, Shumin Deng, Wen Zhang, Ming Qin, Zhuo Chen, Xiaohui Fan,  Huajun Chen*. Molecular Contrastive Learning with Chemical Element Knowledge Graph. AAAI2022. 
+* Xin Shao, Haihong Yang, Xiang Zhuang, Jie Liao, Huajun Chen*, Xiaohui Fan*.  scDeepSort: a Pre-trained Cell-type Annotation Method for Single-cell Transcriptomics using Deep Learning with a Weighted Graph Neural Network. Nucleic Acids Research. 2021.
 
 
 ##  KG & NLP
@@ -17,3 +18,15 @@
 * Mingyang Chen, Wen Zhang, Yuxia Geng, Zezhong Xu, Jeff Z. Pan, Huajun Chen*. Generalizing to Unseen Elements: A Survey on Knowledge Extrapolation for Knowledge Graphs. IJCAI2023.
 * Ningyu Zhang, Lei Li, Xiang Chen, Xiaozhuan Liang, Shumin Deng, Huajun Chen*. Multimodal Analogical Reasoning over Knowledge Graphs. ICLR2023.
 * Wen Zhang, Yushan Zhu, Mingyang Chen, Yuxia Geng, Yufeng Huang, Yajing Xu, Wenting Song, Huajun Chen*.  KGTransformer: Structure Pre-training and Prompt Tuning for Knowledge Graph Transfer. WWW2023. 
+* Shuofei Qiao, Yixin Ou, Ningyu Zhang, Xiang Chen, Yunzhi Yao, Shumin Deng, Chuanqi Tan, Fei Huang, Huajun Chen*. Reasoning with Language Model Prompting: A Survey. ACL2013.
+* Yunzhi Yao, Shengyu Mao, Xiang Chen, Shumin Deng, Ningyu Zhang, Xi Chen and Huajun Chen*. Schema-aware Reference as Prompt Improves Data-Efficient Knowledge Graph Construction. SIGIR2023. 
+* Mingyang Chen,Wen Zhang,Zhen Yao, Yushan Zhu, Yang Gao,Jeff Z. Pan,Huajun Chen*. Entity-Agnostic Representation Learning for Parameter-Efficient Knowledge Graph Embedding. Thirty-Seventh AAAI Conference on Artificial Intelligence. AAAI2023
+* Zhen Yao，Wen Zhang，Mingyang Chen,Yufeng Huang,Yi Yang,Huajun Chen. Analogical Inference Enhanced Knowledge Graph Embedding.  Thirty-Seventh AAAI Conference on Artificial Intelligence. AAAI2023
+* Yuxia Geng,Jiaoyan Chen,Wen Zhang,Jeff Z. Pan, Mingyang Chen,Song Jiang, Huajun Chen*. Relational Message Passing for Fully Inductive Knowledge Graph Completion. ICDE2023.
+* Zezhong Xu, Wen Zhang, Peng Ye, Hui Chen, Huajun Chen*. Neural-Symbolic Entangled Framework for Complex Query Answering. Thirty-Sixth Conference on Neural Information Processing Systems. (NeurIPS2022)
+* Xiang Chen, Lei Li, Ningyu Zhang, Xiaozhuan Liang, Shumin Deng, Chuanqi Tan, Fei Huang, Luo Si, Huajun Chen*. Decoupling Knowledge from Memorization: Retrieval-augmented Prompt Learning. Thirty-Sixth Conference on Neural Information Processing Systems. (NeurIPS2022) 
+* Yuxia Geng，Jiaoyan Chen，Wen Zhang，Zhuo Chen，Jeff Z. Pan，Feiyu Xiong，Huajun Chen*. Disentangled Ontology Embedding for Zero-shot Learning. KDD2022.
+* Lingbing Guo，Zequn Sun，Mingyang Chen，Wei Hu，Qiang Zhang，Huajun Chen*. Understanding and Improving Knowledge Graph Embedding for Entity Alignment. International Conference on Machine Learning (ICML2022) 
+* Mingyang Chen,Wen Zhang,Zhen Yao,Fei Huang,Huajun Chen*. Meta-Learning Based Knowledge Extrapolation for Knowledge Graphs in the Federated Setting. The 31st International Joint Conference on Artificial Intelligence (IJCAI2022) 
+* Ningyu Zhang, Luoqiu Li, Xiang Chen, Shumin Deng, Zhen Bi, Chuanqi Tan, Fei Huang, Huajun Chen*. Differentiable Prompt Makes Pre-trained Language Models Better Few-shot Learners.. Tenth International Conference on Learning Representations. ICLR2022.
+* Xiang Chen, Ningyu Zhang, Xin Xie, Shumin Deng, Yunzhi Yao, Chuanqi Tan, Fei Huang, Luo Si and Huajun Chen*. KnowPrompt: Knowledge-aware Prompt-tuning with Synergistic Optimization for Relation Extraction.  TheWebConference. WWW2022.
