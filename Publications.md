@@ -1,7 +1,9 @@
 # Selected Recent Publications
 
 ##  AI for Science
-* Yin Fang, Qiang Zhang, Ningyu Zhang, Zhuo Chen, Xiang Zhuang, Xin Shao, Xiaohui Fan, Huajun Chen*. Knowledge graph-enhanced molecular contrastive learning with functional prompt. Nature Machine Intelligence. 2023.
+* Yin Fang, Qiang Zhang, Ningyu Zhang, Zhuo Chen, Xiang Zhuang, Xin Shao, Xiaohui Fan, Huajun Chen*.[Knowledge graph-enhanced molecular contrastive learning with functional prompt](https://www.nature.com/articles/s42256-023-00654-0). Nature Machine Intelligence. 2023. `Journal Article` <br>
+[Code](https://github.com/HICAI-ZJU/KANO) | Links
+
 * Xiang Zhuang, Qiang Zhang, Bin Wu, Keyan Ding, Yin Fang, Huajun Chen*. Graph Sampling-based Meta-Learning for Molecular Property Prediction. IJCAI2023.
 * Zeyuan Wang, Qiang Zhang, Shuang-Wei HU, Haoran Yu, Xurui Jin, Zhichen Gong, Huajun Chen*. Multi-level Protein Structure Pre-training via Prompt Learning. ICLR2023. 
 * Jie Liao , Jingyang Qian , Yin Fang , Zhuo Chen , Xiang Zhuang , Ningyu Zhang , Xin Shao , Yining Hu , Penghui Yang , Junyun Cheng , Yang Hu , Lingqi Yu , Haihong Yang , Jinlu Zhang , Xiaoyan Lu , Li Shao , Dan Wu , Yue Gao , Huajun Chen*, Xiaohui Fan*. De novo analysis of bulk RNA-seq data at spatially resolved single-cell resolution. Nature Communications. 2022. 
