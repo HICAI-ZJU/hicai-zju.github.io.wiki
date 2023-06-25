@@ -11,7 +11,7 @@
 [`Code`](https://github.com/ZJUFanLab/bulk2space) | `Resource`
 * Xin Shao , Chengyu Li , Haihong Yang , Xiaoyan Lu , Jie Liao , Penghui Yang , Huajun Chen*, Xiao Xu，Xiaohui Fan. [Knowledge-graph-based cell-cell communication inference for spatially resolved transcriptomic data with SpaTalk](https://www.nature.com/articles/s41467-022-32111-8). **Nature Communications**. 2022. <br>
 [`Code`](https://github.com/ZJUFanLab/SpaTalk) | `Resource`
-* Ningyu Zhang, Zhen Bi, Xiaozhuan Liang, Siyuan Cheng, Haosen Hong, Shumin Deng, Qiang Zhang, Jiazhang Lian, Huajun Chen*.  [OntoProtein: Protein Pretraining With Gene Ontology Embedding](https://arxiv.org/abs/2201.11147). **International Conference on Learning Representations(ICLR)**. 2022. <br>
+* Ningyu Zhang, Zhen Bi, Xiaozhuan Liang, Siyuan Cheng, Haosen Hong, Shumin Deng, Qiang Zhang, Jiazhang Lian, Huajun Chen*.  [OntoProtein: Protein Pretraining With Gene Ontology Embedding](https://arxiv.org/abs/2201.11147). **Tenth International Conference on Learning Representations(ICLR)**. 2022. <br>
 [`Code`](https://github.com/zjunlp/OntoProtein) | `Resource`
 * Yin Fang, Qiang Zhang, Haihong Yang, Xiang Zhuang, Shumin Deng, Wen Zhang, Ming Qin, Zhuo Chen, Xiaohui Fan,  Huajun Chen*. [Molecular Contrastive Learning with Chemical Element Knowledge Graph](https://ojs.aaai.org/index.php/AAAI/article/view/20313). **Association for the Advancement of Artificial Intelligence（AAAI）**. 2022. <br>
 [`Code`](https://github.com/ZJU-Fangyin/KCL) | `Resource` 
