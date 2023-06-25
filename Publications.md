@@ -5,7 +5,7 @@
 [`Code`](https://github.com/HICAI-ZJU/KANO) | `Resource`
 * Zeyuan Wang, Qiang Zhang, Shuang-Wei HU, Haoran Yu, Xurui Jin, Zhichen Gong, Huajun Chen*. [Multi-level Protein Structure Pre-training via Prompt Learning](https://openreview.net/forum?id=XGagtiJ8XC&referrer=%5BAuthor%20Console%5D(%2Fgroup%3Fid%3DICLR.cc%2F2023%2FConference%2FAuthors%23your-submissions)). **International Conference on Learning Representations(ICLR)**. 2023. <br>
 [`Code`](https://github.com/HICAI-ZJU/PromptProtein) | [`Resource`](https://hicai-zju.github.io/ProteinPromptEngineering/)
-* Xiang Zhuang, Qiang Zhang, Bin Wu, Keyan Ding, Yin Fang, Huajun Chen*. [Graph Sampling-based Meta-Learning for Molecular Property Prediction](). **International Joint Conference on Artificial Intelligence（IJCAI）**. 2023. <br>
+* Xiang Zhuang, Qiang Zhang, Bin Wu, Keyan Ding, Yin Fang, Huajun Chen*. [Graph Sampling-based Meta-Learning for Molecular Property Prediction](). **International Joint Conference on Artificial Intelligenc(IJCAI)**. 2023. <br>
 [`Code`](https://github.com/HICAI-ZJU/GS-Meta) | `Resource`
 * Jie Liao , Jingyang Qian , Yin Fang , Zhuo Chen , Xiang Zhuang , Ningyu Zhang , Xin Shao , Yining Hu , Penghui Yang , Junyun Cheng , Yang Hu , Lingqi Yu , Haihong Yang , Jinlu Zhang , Xiaoyan Lu , Li Shao , Dan Wu , Yue Gao , Huajun Chen*, Xiaohui Fan*. [De novo analysis of bulk RNA-seq data at spatially resolved single-cell resolution](https://www.nature.com/articles/s41467-022-34271-z). **Nature Communications**. 2022. <br>
 [`Code`](https://github.com/ZJUFanLab/bulk2space) | `Resource`
@@ -13,19 +13,24 @@
 [`Code`](https://github.com/ZJUFanLab/SpaTalk) | `Resource`
 * Ningyu Zhang, Zhen Bi, Xiaozhuan Liang, Siyuan Cheng, Haosen Hong, Shumin Deng, Qiang Zhang, Jiazhang Lian, Huajun Chen*.  [OntoProtein: Protein Pretraining With Gene Ontology Embedding](https://arxiv.org/abs/2201.11147). **Tenth International Conference on Learning Representations(ICLR)**. 2022. <br>
 [`Code`](https://github.com/zjunlp/OntoProtein) | `Resource`
-* Yin Fang, Qiang Zhang, Haihong Yang, Xiang Zhuang, Shumin Deng, Wen Zhang, Ming Qin, Zhuo Chen, Xiaohui Fan,  Huajun Chen*. [Molecular Contrastive Learning with Chemical Element Knowledge Graph](https://ojs.aaai.org/index.php/AAAI/article/view/20313). **Association for the Advancement of Artificial Intelligence（AAAI）**. 2022. <br>
+* Yin Fang, Qiang Zhang, Haihong Yang, Xiang Zhuang, Shumin Deng, Wen Zhang, Ming Qin, Zhuo Chen, Xiaohui Fan,  Huajun Chen*. [Molecular Contrastive Learning with Chemical Element Knowledge Graph](https://ojs.aaai.org/index.php/AAAI/article/view/20313). **Association for the Advancement of Artificial Intelligence(AAAI)**. 2022. <br>
 [`Code`](https://github.com/ZJU-Fangyin/KCL) | `Resource` 
-* Xin Shao, Haihong Yang, Xiang Zhuang, Jie Liao, Huajun Chen*, Xiaohui Fan*.  [scDeepSort: a Pre-trained Cell-type Annotation Method for Single-cell Transcriptomics using Deep Learning with a Weighted Graph Neural Network](https://academic.oup.com/nar/article/49/21/e122/6368052?login=false). **Nucleic Acids Research**. 2021. <br>
+* Xin Shao, Haihong Yang, Xiang Zhuang, Jie Liao, Huajun Chen*, Xiaohui Fan*.  [scDeepSort: a Pre-trained Cell-type Annotation Method for Single-cell Transcriptomics using Deep Learning with a Weighted Graph Neural Network](https://academic.oup.com/nar/article/49/21/e122/6368052?login=false). **Nucleic Acids Research**. **Nucleic Acids Research**. 2021. <br>
 [`Code`](https://github.com/ZJUFanLab/scDeepSort) | `Resource` 
 
 
 ##  KG & NLP
-* Jiaoyan Chen, Yuxia Geng, Zhuo Chen, Jeff Z. Pan, Yuan He, Wen Zhang, Ian Horrocks and Huajun Chen*. Zero-shot and Few-shot Learning with Knowledge Graphs: A Comprehensive Survey. Proceedings of the IEEE. 2023.
-* Mingyang Chen, Wen Zhang, Yuxia Geng, Zezhong Xu, Jeff Z. Pan, Huajun Chen*. Generalizing to Unseen Elements: A Survey on Knowledge Extrapolation for Knowledge Graphs. IJCAI2023.
-* Ningyu Zhang, Lei Li, Xiang Chen, Xiaozhuan Liang, Shumin Deng, Huajun Chen*. Multimodal Analogical Reasoning over Knowledge Graphs. ICLR2023.
+* Jiaoyan Chen, Yuxia Geng, Zhuo Chen, Jeff Z. Pan, Yuan He, Wen Zhang, Ian Horrocks and Huajun Chen*. [Zero-shot and Few-shot Learning with Knowledge Graphs: A Comprehensive Survey](https://ieeexplore.ieee.org/abstract/document/10144560). **Proceedings of the IEEE**. 2023. <br>
+`Code`| `Resource` 
+* Mingyang Chen, Wen Zhang, Yuxia Geng, Zezhong Xu, Jeff Z. Pan, Huajun Chen*. [Generalizing to Unseen Elements: A Survey on Knowledge Extrapolation for Knowledge Graphs](https://arxiv.org/abs/2302.01859). **International Joint Conference on Artificial Intelligence(IJCAI)**. 2023. <br>
+`Code`| `Resource` 
+* Ningyu Zhang, Lei Li, Xiang Chen, Xiaozhuan Liang, Shumin Deng, Huajun Chen*. [Multimodal Analogical Reasoning over Knowledge Graphs](https://arxiv.org/abs/2210.00312). **International Conference on Learning Representations(ICLR)**. 2023. <br>
+[`Code`](https://github.com/zjunlp/MKG_Analogy) | `Resource` 
 * Wen Zhang, Yushan Zhu, Mingyang Chen, Yuxia Geng, Yufeng Huang, Yajing Xu, Wenting Song, Huajun Chen*.  KGTransformer: Structure Pre-training and Prompt Tuning for Knowledge Graph Transfer. WWW2023. 
-* Shuofei Qiao, Yixin Ou, Ningyu Zhang, Xiang Chen, Yunzhi Yao, Shumin Deng, Chuanqi Tan, Fei Huang, Huajun Chen*. Reasoning with Language Model Prompting: A Survey. ACL2023.
-* Yunzhi Yao, Shengyu Mao, Xiang Chen, Shumin Deng, Ningyu Zhang, Xi Chen and Huajun Chen*. Schema-aware Reference as Prompt Improves Data-Efficient Knowledge Graph Construction. SIGIR2023. 
+* Shuofei Qiao, Yixin Ou, Ningyu Zhang, Xiang Chen, Yunzhi Yao, Shumin Deng, Chuanqi Tan, Fei Huang, Huajun Chen*. [Reasoning with Language Model Prompting: A Survey](https://arxiv.org/abs/2212.09597).** Annual Meeting of the Association for Computational Linguistics(ACL)**. 2023. <br>
+[`Code`](https://github.com/zjunlp/Prompt4ReasoningPapers) | `Resource` 
+* Yunzhi Yao, Shengyu Mao, Xiang Chen, Shumin Deng, Ningyu Zhang, Xi Chen and Huajun Chen*. [Schema-aware Reference as Prompt Improves Data-Efficient Knowledge Graph Construction](https://arxiv.org/abs/2210.10709). **ACM SIGIR(SIGIR)**. 2023. <br> 
+[`Code`](https://github.com/zjunlp/RAP) | `Resource` 
 * Mingyang Chen,Wen Zhang,Zhen Yao, Yushan Zhu, Yang Gao,Jeff Z. Pan,Huajun Chen*. Entity-Agnostic Representation Learning for Parameter-Efficient Knowledge Graph Embedding. Thirty-Seventh AAAI Conference on Artificial Intelligence. AAAI2023
 * Zhen Yao，Wen Zhang，Mingyang Chen,Yufeng Huang,Yi Yang,Huajun Chen. Analogical Inference Enhanced Knowledge Graph Embedding.  Thirty-Seventh AAAI Conference on Artificial Intelligence. AAAI2023
 * Yuxia Geng,Jiaoyan Chen,Wen Zhang,Jeff Z. Pan, Mingyang Chen,Song Jiang, Huajun Chen*. Relational Message Passing for Fully Inductive Knowledge Graph Completion. ICDE2023.
