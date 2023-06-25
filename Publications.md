@@ -7,7 +7,8 @@
 [`Code`](https://github.com/HICAI-ZJU/PromptProtein) | [`Resource`](https://hicai-zju.github.io/ProteinPromptEngineering/)
 * Xiang Zhuang, Qiang Zhang, Bin Wu, Keyan Ding, Yin Fang, Huajun Chen*. . IJCAI2023.
 
-* Jie Liao , Jingyang Qian , Yin Fang , Zhuo Chen , Xiang Zhuang , Ningyu Zhang , Xin Shao , Yining Hu , Penghui Yang , Junyun Cheng , Yang Hu , Lingqi Yu , Haihong Yang , Jinlu Zhang , Xiaoyan Lu , Li Shao , Dan Wu , Yue Gao , Huajun Chen*, Xiaohui Fan*. De novo analysis of bulk RNA-seq data at spatially resolved single-cell resolution. Nature Communications. 2022. 
+* Jie Liao , Jingyang Qian , Yin Fang , Zhuo Chen , Xiang Zhuang , Ningyu Zhang , Xin Shao , Yining Hu , Penghui Yang , Junyun Cheng , Yang Hu , Lingqi Yu , Haihong Yang , Jinlu Zhang , Xiaoyan Lu , Li Shao , Dan Wu , Yue Gao , Huajun Chen*, Xiaohui Fan*. [De novo analysis of bulk RNA-seq data at spatially resolved single-cell resolution](https://www.nature.com/articles/s41467-022-34271-z). **Nature Communications**. 2022. <br>
+[`Code`](https://github.com/ZJUFanLab/bulk2space) | `Resource`
 * Xin Shao , Chengyu Li , Haihong Yang , Xiaoyan Lu , Jie Liao , Penghui Yang , Huajun Chen*, Xiao Xu，Xiaohui Fan. Knowledge-graph-based cell-cell communication inference for spatially resolved transcriptomic data with SpaTalk. Nature Communications. 2022.
 * Ningyu Zhang, Zhen Bi, Xiaozhuan Liang, Siyuan Cheng, Haosen Hong, Shumin Deng, Qiang Zhang, Jiazhang Lian, Huajun Chen*.  OntoProtein: Protein Pretraining With Gene Ontology Embedding.  Tenth International Conference on Learning Representations. ICLR2022. 
 * Yin Fang, Qiang Zhang, Haihong Yang, Xiang Zhuang, Shumin Deng, Wen Zhang, Ming Qin, Zhuo Chen, Xiaohui Fan,  Huajun Chen*. Molecular Contrastive Learning with Chemical Element Knowledge Graph. AAAI2022. 
