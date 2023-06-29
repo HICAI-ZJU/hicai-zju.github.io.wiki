@@ -39,7 +39,7 @@
 * Yuxia Geng,Jiaoyan Chen,Wen Zhang,Jeff Z. Pan, Mingyang Chen,Song Jiang, Huajun Chen*. [Relational Message Passing for Fully Inductive Knowledge Graph Completion](https://arxiv.org/abs/2210.03994). **International Conference On Data Engineering(ICDE)**. 2023. <br> 
 [`Code`](https://github.com/zjukg/RMPI) | `Resource` 
 * Zezhong Xu, Wen Zhang, Peng Ye, Hui Chen, Huajun Chen*. [Neural-Symbolic Entangled Framework for Complex Query Answering](https://arxiv.org/abs/2209.08779). **Thirty-Sixth Conference on Neural Information Processing Systems(NeurIPS)**. 2023. <br> 
-`Code`| `Resource` 
+[`Code`](https://github.com/zjukg/ENeSy) | `Resource` 
 * Xiang Chen, Lei Li, Ningyu Zhang, Xiaozhuan Liang, Shumin Deng, Chuanqi Tan, Fei Huang, Luo Si, Huajun Chen*. [Decoupling Knowledge from Memorization: Retrieval-augmented Prompt Learning](https://arxiv.org/abs/2205.14704). **Thirty-Sixth Conference on Neural Information Processing Systems(NeurIPS)**. 2022. <br> 
 [`Code`](https://github.com/zjunlp/PromptKG/tree/main/research/RetroPrompt) | `Resource` 
 * Yuxia Geng，Jiaoyan Chen，Wen Zhang，Zhuo Chen，Jeff Z. Pan，Feiyu Xiong，Huajun Chen*. [Disentangled Ontology Embedding for Zero-shot Learning](https://dl.acm.org/doi/abs/10.1145/3534678.3539453). **ACM SIGKDD Conference on Knowledge Discovery and Data Mining(KDD)**. 2022. <br> 
