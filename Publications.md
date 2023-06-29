@@ -23,7 +23,7 @@
 * Jiaoyan Chen, Yuxia Geng, Zhuo Chen, Jeff Z. Pan, Yuan He, Wen Zhang, Ian Horrocks and Huajun Chen*. [Zero-shot and Few-shot Learning with Knowledge Graphs: A Comprehensive Survey](https://ieeexplore.ieee.org/abstract/document/10144560). **Proceedings of the IEEE**. 2023. <br>
 <!--`Code`| `Resource`--> 
 * Mingyang Chen, Wen Zhang, Yuxia Geng, Zezhong Xu, Jeff Z. Pan, Huajun Chen*. [Generalizing to Unseen Elements: A Survey on Knowledge Extrapolation for Knowledge Graphs](https://arxiv.org/abs/2302.01859). **International Joint Conference on Artificial Intelligence(IJCAI)**. 2023. <br>
-`Code`| `Resource` 
+<!--`Code`| `Resource`--> 
 * Ningyu Zhang, Lei Li, Xiang Chen, Xiaozhuan Liang, Shumin Deng, Huajun Chen*. [Multimodal Analogical Reasoning over Knowledge Graphs](https://arxiv.org/abs/2210.00312). **International Conference on Learning Representations(ICLR)**. 2023. <br>
 [`Code`](https://github.com/zjunlp/MKG_Analogy) | `Resource` 
 * Wen Zhang, Yushan Zhu, Mingyang Chen, Yuxia Geng, Yufeng Huang, Yajing Xu, Wenting Song, Huajun Chen*.  KGTransformer: Structure Pre-training and Prompt Tuning for Knowledge Graph Transfer.  **Proceedings of the ACM Web Conference(WWW)**. 2022. <br> 
@@ -33,7 +33,7 @@
 * Yunzhi Yao, Shengyu Mao, Xiang Chen, Shumin Deng, Ningyu Zhang, Xi Chen and Huajun Chen*. [Schema-aware Reference as Prompt Improves Data-Efficient Knowledge Graph Construction](https://arxiv.org/abs/2210.10709). **Special Interest Group on Information Retrieval (SIGIR)**. 2023. <br> 
 [`Code`](https://github.com/zjunlp/RAP) | `Resource` 
 * Mingyang Chen,Wen Zhang,Zhen Yao, Yushan Zhu, Yang Gao,Jeff Z. Pan,Huajun Chen*. [Entity-Agnostic Representation Learning for Parameter-Efficient Knowledge Graph Embedding](https://arxiv.org/abs/2302.01849). **Thirty-Seventh AAAI Conference on Artificial Intelligence(AAAI)**. 2023. <br> 
-`Code`| `Resource` 
+[`Code`](https://github.com/zjukg/EARL) | `Resource` 
 * Zhen Yao，Wen Zhang，Mingyang Chen,Yufeng Huang,Yi Yang,Huajun Chen. [Analogical Inference Enhanced Knowledge Graph Embedding](https://arxiv.org/abs/2301.00982).  **Thirty-Seventh AAAI Conference on Artificial Intelligence(AAAI)**. 2023. <br> 
 [`Code`](https://github.com/zjukg/AnKGE) | `Resource` 
 * Yuxia Geng,Jiaoyan Chen,Wen Zhang,Jeff Z. Pan, Mingyang Chen,Song Jiang, Huajun Chen*. [Relational Message Passing for Fully Inductive Knowledge Graph Completion](https://arxiv.org/abs/2210.03994). **International Conference On Data Engineering(ICDE)**. 2023. <br> 
